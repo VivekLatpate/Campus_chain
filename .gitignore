@@ -1,12 +1,45 @@
-# Node
-node_modules
-.next
-dist
-out
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
 
-# Env
+# Build outputs
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Foundry
+cache/
+broadcast/
+lib/
+
+# Environment variables
 .env
 .env.local
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
 # OS
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+next-env.d.ts
